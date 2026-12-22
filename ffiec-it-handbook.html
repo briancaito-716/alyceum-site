@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORPHEUS 0.0 | FFIEC IT Examination Handbook: booklets and AI governance</title>
+<meta name="claude:search" content="A reference page listing every FFIEC IT Examination Handbook booklet and section, with links to the FFIEC site and the FINOS AI Governance Framework risks tied to each. Readers browse booklet tables and see which sections matter for AI and where the mapping has gaps. Dark charcoal page with neon green accents.">
+<meta name="description" content="Every FFIEC IT Examination Handbook booklet and section, what each examines, and where it ties to FINOS AI Governance Framework risks, as of December 22, 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --neon:#39FF14; --bg:#2D2D2D; --panel:#363636; --line:#4a4a4a; --text:#e8e8e8; --muted:#a8a8a8; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.55 Inter, system-ui, sans-serif; }
+  a { color:var(--neon); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  header, main, footer { max-width:1180px; margin:0 auto; padding:0 24px; }
+  header { padding-top:56px; padding-bottom:24px; border-bottom:1px solid var(--line); }
+  .mark { font:700 15px/1 'Courier New', Courier, monospace; letter-spacing:.18em; color:var(--neon); text-shadow:0 0 6px var(--neon), 0 0 14px rgba(57,255,20,.45); }
+  .cursor { display:inline-block; width:.6em; margin-left:2px; animation:blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity:0; } }
+  h1 { font:700 40px/1.15 'Space Grotesk', sans-serif; margin:14px 0 12px; }
+  h2 { font:700 24px/1.2 'Space Grotesk', sans-serif; margin:0 0 8px; color:var(--neon); }
+  h2 .code { font:600 12px/1 Inter, sans-serif; letter-spacing:.12em; color:var(--muted); border:1px solid var(--line); border-radius:4px; padding:4px 6px; vertical-align:middle; margin-left:8px; }
+  .sub { color:var(--muted); max-width:780px; margin:0; }
+  .stats, .facts { display:flex; gap:32px; flex-wrap:wrap; margin-top:24px; }
+  .stats div { font:700 30px/1 'Space Grotesk', sans-serif; color:var(--neon); }
+  .facts { margin:0 0 16px; gap:28px; }
+  .facts div { font:700 22px/1 'Space Grotesk', sans-serif; color:var(--neon); }
+  .facts div.txt { font:600 14px/1.3 Inter, sans-serif; }
+  .stats span, .facts span { display:block; font:500 12px/1.4 Inter, sans-serif; color:var(--muted); margin-top:6px; letter-spacing:.04em; }
+  nav { display:flex; gap:18px; flex-wrap:wrap; margin-top:24px; font-size:13px; }
+  section { padding:40px 0 8px; }
+  .lead { color:var(--muted); max-width:820px; margin:0 0 16px; }
+  .scroll { overflow-x:auto; border:1px solid var(--line); border-radius:6px; }
+  table { width:100%; border-collapse:collapse; font-size:13.5px; }
+  th { text-align:left; font:600 11px/1.3 Inter, sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); background:var(--panel); padding:10px 12px; border-bottom:1px solid var(--line); }
+  td { padding:9px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  tr:last-child td { border-bottom:none; }
+  tr.hit td.n { text-shadow:0 0 6px rgba(57,255,20,.6); }
+  td.n { font-family:'Space Grotesk', sans-serif; color:var(--neon); white-space:nowrap; width:110px; }
+  td.name { font-weight:500; min-width:260px; }
+  .chip { display:inline-block; font-size:12px; border:1px solid rgba(57,255,20,.45); border-radius:12px; padding:2px 9px; margin:2px 4px 2px 0; }
+  .chip span { color:var(--muted); margin-left:4px; font-size:11px; }
+  .none { color:#777; font-size:12px; }
+  .note { border-left:3px solid var(--neon); padding:12px 16px; background:var(--panel); margin:16px 0 0; color:var(--muted); max-width:860px; }
+  footer { padding:48px 24px 64px; color:var(--muted); font-size:12.5px; border-top:1px solid var(--line); margin-top:48px; }
+  @media (max-width:640px) { h1 { font-size:30px; } td.name { min-width:180px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="mark">ORPHEUS 0.0 &middot; ALYCEUM.AI GOVERNANCE<span class="cursor">_</span></div>
+  <h1>FFIEC IT Examination Handbook: booklets and AI governance</h1>
+  <p class="sub">Every booklet and section US bank examiners use to assess technology, what each one examines, and where it ties to the FINOS AI Governance Framework and the <a href="ai-governance-catalog.html">AI governance catalog</a>. Section list checked against the live FFIEC site as of December 22, 2026. Titles and links only: read the booklets themselves at the FFIEC site.</p>
+  <div class="stats">
+    <div>10<span>CURRENT BOOKLETS</span></div>
+    <div>98<span>SECTIONS AND APPENDICES</span></div>
+    <div>17<span>SECTIONS TIED TO FINOS AIGF RISKS</span></div>
+    <div>7 of 24<span>FINOS RISKS WITH NO FFIEC TIE</span></div>
+  </div>
+  <nav>
+    <a href="#aud">Audit</a><a href="#bcm">Business Continuity Management</a><a href="#dam">Development, Acquisition, and Maintenance</a><a href="#sec">Information Security</a><a href="#mgt">Management</a><a href="#aio">Architecture, Infrastructure, and Operations</a><a href="#ots">Outsourcing Technology Services</a><a href="#rps">Retail Payment Systems</a><a href="#wps">Wholesale Payment Systems</a><a href="#tsp">Supervision of Technology Service Providers</a><a href="#ai">AI-relevant sections</a><a href="#gaps">Gaps</a><a href="ai-governance-catalog.html">Catalog</a>
+  </nav>
+</header>
+<main>
+
+<section id="ai">
+  <h2>Sections that matter most for AI</h2>
+  <p class="lead">The Handbook has no AI booklet. These subsections carry most of the weight when an examiner looks at an AI system. FINOS maps risks at the top-section level, so most of these do not appear on their own below.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Ref</th><th>Subsection</th><th>Why it matters for AI</th></tr></thead>
+    <tbody>
+<tr><td class="n">AIO VII.D</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/architecture-infrastructure-and-operations/vii-evolving-technologies/viid-artificial-intelligence-and-machine-learning/" rel="noopener">Artificial Intelligence and Machine Learning</a></td><td>The one place the Handbook names AI and ML. FINOS maps no risk to its parent section, AIO VII.</td></tr>
+<tr><td class="n">AIO III.A</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/architecture-infrastructure-and-operations/iii-common-aio-risk-management-topics/iiia-data-governance-and-data-management/" rel="noopener">Data Governance and Data Management</a></td><td>Data classification, analytics and non-production data: the inputs every model depends on.</td></tr>
+<tr><td class="n">AIO VI.B.7</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/architecture-infrastructure-and-operations/vi-operations/vib-it-operational-processes/vib7-log-management/" rel="noopener">Log Management</a></td><td>Where an examiner looks for the record of what a system, or an agent, actually did.</td></tr>
+<tr><td class="n">DAM V.D.1</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/development-acquisition-and-maintenance/v-development/vd-functional-development-types/vd1-model-development/" rel="noopener">Model Development</a></td><td>Development controls for models, alongside SR 26-2 model risk guidance.</td></tr>
+<tr><td class="n">DAM IV.Q</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/development-acquisition-and-maintenance/iv-common-development-acquisition-and-maintenance-risk-topics/ivq-supply-chain-considerations/" rel="noopener">Supply Chain Considerations</a></td><td>Supply chain risk and software bills of material; applies to models, plugins and MCP servers.</td></tr>
+<tr><td class="n">DAM IV.I</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/development-acquisition-and-maintenance/iv-common-development-acquisition-and-maintenance-risk-topics/ivi-application-programming-interfaces/" rel="noopener">Application Programming Interfaces</a></td><td>API gateways and API risk: the surface AI agents call tools through.</td></tr>
+<tr><td class="n">SEC II.C.7(c)</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/information-security/ii-information-security-program-management/iic-risk-mitigation/iic7-user-security-controls/iic7-c-segregation-of-duties/" rel="noopener">Segregation of Duties</a></td><td>The control behind least-privilege agents and human approval before action.</td></tr>
+<tr><td class="n">SEC II.C.20</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/information-security/ii-information-security-program-management/iic-risk-mitigation/iic20-oversight-of-third-party-service-providers/" rel="noopener">Oversight of Third-Party Service Providers</a></td><td>Security oversight of hosted model providers and cloud AI services.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="aud">
+  <h2><a href="https://ithandbook.ffiec.gov/it-booklets/audit/" rel="noopener">Audit</a> <span class="code">AUD</span></h2>
+  <p class="lead">How examiners judge the IT audit function: independence, staffing, risk-based audit plans and audit of outsourced work.</p>
+  <div class="facts">
+    <div>11<span>SECTIONS</span></div>
+    <div>2<span>TIED TO FINOS AIGF RISKS</span></div>
+    <div>12<span>DISTINCT FINOS RISKS</span></div>
+    <div class="txt"><a href="ai-governance-catalog.html">Catalog items 13, 34, 37</a><span>MODEL RISK; AI RISK FRAMEWORKS</span></div>
+  </div>
+  <div class="scroll"><table>
+    <thead><tr><th>Ref</th><th>Section</th><th>FINOS AIGF risks mapped here</th></tr></thead>
+    <tbody>
+<tr><td class="n">AUD intro</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/audit/introduction/" rel="noopener">Introduction</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">AUD-1</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/audit/it-audit-roles-and-responsibilities/" rel="noopener">IT Audit Roles and Responsibilities</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">AUD-2</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/audit/independence-and-staffing-of-internal-it-audit/" rel="noopener">Independence and Staffing of Internal IT Audit</a></td><td><span class="none">None mapped</span></td></tr>
+<tr class="hit"><td class="n">AUD-3</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/audit/internal-audit-program/" rel="noopener">Internal Audit Program</a></td><td><a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-22_regulatory-compliance-and-oversight.md" rel="noopener" title="Regulatory Compliance and Oversight">RI-22 Regulatory Compliance and Oversight <span>RC</span></a></td></tr>
+<tr class="hit"><td class="n">AUD-4</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/audit/risk-assessment-and-risk-based-auditing/" rel="noopener">Risk Assessment and Risk-Based Auditing</a></td><td><a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-2_information-leaked-to-vector-store.md" rel="noopener" title="Information Leaked to Vector Store">RI-2 Information Leaked to Vector Store <span>SEC</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-4_hallucination-and-inaccurate-outputs.md" rel="noopener" title="Hallucination and Inaccurate Outputs">RI-4 Hallucination and Inaccurate Outputs <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-5_foundation-model-versioning.md" rel="noopener" title="Foundation Model Versioning">RI-5 Foundation Model Versioning <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-6_non-deterministic-behaviour.md" rel="noopener" title="Non-Deterministic Behaviour">RI-6 Non-Deterministic Behaviour <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-9_data-poisoning.md" rel="noopener" title="Data Poisoning">RI-9 Data Poisoning <span>SEC</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-14_inadequate-system-alignment.md" rel="noopener" title="Inadequate System Alignment">RI-14 Inadequate System Alignment <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-16_bias-and-discrimination.md" rel="noopener" title="Bias and Discrimination">RI-16 Bias and Discrimination <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-17_lack-of-explainability.md" rel="noopener" title="Lack of Explainability">RI-17 Lack of Explainability <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-18_model-overreach-expanded-use.md" rel="noopener" title="Model Overreach / Expanded Use">RI-18 Model Overreach / Expanded Use <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-19_data-quality-and-drift.md" rel="noopener" title="Data Quality and Drift">RI-19 Data Quality and Drift <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-20_reputational-risk.md" rel="noopener" title="Reputational Risk">RI-20 Reputational Risk <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-22_regulatory-compliance-and-oversight.md" rel="noopener" title="Regulatory Compliance and Oversight">RI-22 Regulatory Compliance and Oversight <span>RC</span></a></td></tr>
+<tr><td class="n">AUD-5</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/audit/audit-participation-in-application-development-acquisition-conversions-and-testing/" rel="noopener">Audit Participation in Application Development, Acquisition, Conversions, and Testing</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">AUD-6</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/audit/outsourcing-internal-it-audit/" rel="noopener">Outsourcing Internal IT Audit</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">AUD-7</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/audit/third-party-reviews-of-technology-service-providers/" rel="noopener">Third-Party Reviews of Technology Service Providers</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">AUD App. A</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/audit/appendix-a-examination-procedures/" rel="noopener">Appendix A: Examination Procedures</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">AUD App. B</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/audit/appendix-b-glossary/" rel="noopener">Appendix B: Glossary</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">AUD App. C</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/audit/appendix-c-laws-regulations-and-guidance/" rel="noopener">Appendix C: Laws, Regulations, and Guidance</a></td><td><span class="none">None mapped</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section id="bcm">
+  <h2><a href="https://ithandbook.ffiec.gov/it-booklets/business-continuity-management/" rel="noopener">Business Continuity Management</a> <span class="code">BCM</span></h2>
+  <p class="lead">How an institution keeps critical services running: impact analysis, resilience strategies, plans, exercises and board reporting.</p>
+  <div class="facts">
+    <div>14<span>SECTIONS</span></div>
+    <div>3<span>TIED TO FINOS AIGF RISKS</span></div>
+    <div>2<span>DISTINCT FINOS RISKS</span></div>
+    <div class="txt"><a href="ai-governance-catalog.html">Catalog items 24, 44</a><span>CYBERSECURITY</span></div>
+  </div>
+  <div class="scroll"><table>
+    <thead><tr><th>Ref</th><th>Section</th><th>FINOS AIGF risks mapped here</th></tr></thead>
+    <tbody>
+<tr><td class="n">BCM intro</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/business-continuity-management/introduction/" rel="noopener">Introduction</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">BCM-1</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/business-continuity-management/i-business-continuity-management/" rel="noopener">I Business Continuity Management</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">BCM-2</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/business-continuity-management/ii-business-continuity-management-governance/" rel="noopener">II Business Continuity Management Governance</a></td><td><span class="none">None mapped</span></td></tr>
+<tr class="hit"><td class="n">BCM-3</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/business-continuity-management/iii-risk-management/" rel="noopener">III Risk Management</a></td><td><a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-20_reputational-risk.md" rel="noopener" title="Reputational Risk">RI-20 Reputational Risk <span>OP</span></a></td></tr>
+<tr class="hit"><td class="n">BCM-4</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/business-continuity-management/iv-business-continuity-strategies/" rel="noopener">IV Business Continuity Strategies</a></td><td><a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-7_availability-of-foundational-model.md" rel="noopener" title="Availability of Foundational Model">RI-7 Availability of Foundational Model <span>OP</span></a></td></tr>
+<tr class="hit"><td class="n">BCM-5</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/business-continuity-management/v-business-continuity-plan/" rel="noopener">V Business Continuity Plan</a></td><td><a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-7_availability-of-foundational-model.md" rel="noopener" title="Availability of Foundational Model">RI-7 Availability of Foundational Model <span>OP</span></a></td></tr>
+<tr><td class="n">BCM-6</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/business-continuity-management/vi-training/" rel="noopener">VI Training</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">BCM-7</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/business-continuity-management/vii-exercises-and-tests/" rel="noopener">VII Exercises and Tests</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">BCM-8</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/business-continuity-management/viii-maintenance-and-improvement/" rel="noopener">VIII Maintenance and Improvement</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">BCM-9</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/business-continuity-management/ix-board-reporting/" rel="noopener">IX Board Reporting</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">BCM App. A</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/business-continuity-management/appendix-a-examination-procedures/" rel="noopener">Appendix A: Examination Procedures</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">BCM App. B</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/business-continuity-management/appendix-b-glossary/" rel="noopener">Appendix B: Glossary</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">BCM App. C</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/business-continuity-management/appendix-c-abbreviations/" rel="noopener">Appendix C: Abbreviations</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">BCM App. D</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/business-continuity-management/appendix-d-references/" rel="noopener">Appendix D: References</a></td><td><span class="none">None mapped</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section id="dam">
+  <h2><a href="https://ithandbook.ffiec.gov/it-booklets/development-acquisition-and-maintenance/" rel="noopener">Development, Acquisition, and Maintenance</a> <span class="code">DAM</span></h2>
+  <p class="lead">How systems, software and models are built, bought and changed: governance, secure development, supply chain, testing and change control.</p>
+  <div class="facts">
+    <div>12<span>SECTIONS</span></div>
+    <div>5<span>TIED TO FINOS AIGF RISKS</span></div>
+    <div>11<span>DISTINCT FINOS RISKS</span></div>
+    <div class="txt"><a href="ai-governance-catalog.html">Catalog items 13, 39 to 41, 43</a><span>MODEL RISK; CYBERSECURITY</span></div>
+  </div>
+  <div class="scroll"><table>
+    <thead><tr><th>Ref</th><th>Section</th><th>FINOS AIGF risks mapped here</th></tr></thead>
+    <tbody>
+<tr><td class="n">DAM intro</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/development-acquisition-and-maintenance/introduction/" rel="noopener">Introduction</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">DAM-1</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/development-acquisition-and-maintenance/i-overview-of-development-acquisition-and-maintenance/" rel="noopener">I Overview of Development, Acquisition, and Maintenance</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">DAM-2</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/development-acquisition-and-maintenance/ii-governance-of-development-acquisition-and-maintenance/" rel="noopener">II Governance of Development, Acquisition, and Maintenance</a></td><td><span class="none">None mapped</span></td></tr>
+<tr class="hit"><td class="n">DAM-3</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/development-acquisition-and-maintenance/iii-risk-management-of-development-acquisition-and-maintenance/" rel="noopener">III Risk Management of Development, Acquisition, and Maintenance</a></td><td><a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-4_hallucination-and-inaccurate-outputs.md" rel="noopener" title="Hallucination and Inaccurate Outputs">RI-4 Hallucination and Inaccurate Outputs <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-6_non-deterministic-behaviour.md" rel="noopener" title="Non-Deterministic Behaviour">RI-6 Non-Deterministic Behaviour <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-8_tampering-with-the-foundational-model.md" rel="noopener" title="Tampering With the Foundational Model">RI-8 Tampering With the Foundational Model <span>SEC</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-9_data-poisoning.md" rel="noopener" title="Data Poisoning">RI-9 Data Poisoning <span>SEC</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-14_inadequate-system-alignment.md" rel="noopener" title="Inadequate System Alignment">RI-14 Inadequate System Alignment <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-16_bias-and-discrimination.md" rel="noopener" title="Bias and Discrimination">RI-16 Bias and Discrimination <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-17_lack-of-explainability.md" rel="noopener" title="Lack of Explainability">RI-17 Lack of Explainability <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-19_data-quality-and-drift.md" rel="noopener" title="Data Quality and Drift">RI-19 Data Quality and Drift <span>OP</span></a></td></tr>
+<tr class="hit"><td class="n">DAM-4</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/development-acquisition-and-maintenance/iv-common-development-acquisition-and-maintenance-risk-topics/" rel="noopener">IV Common Development, Acquisition, and Maintenance Risk Topics</a></td><td><a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-10_prompt-injection.md" rel="noopener" title="Prompt Injection">RI-10 Prompt Injection <span>SEC</span></a></td></tr>
+<tr class="hit"><td class="n">DAM-5</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/development-acquisition-and-maintenance/v-development/" rel="noopener">V Development</a></td><td><a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-10_prompt-injection.md" rel="noopener" title="Prompt Injection">RI-10 Prompt Injection <span>SEC</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-14_inadequate-system-alignment.md" rel="noopener" title="Inadequate System Alignment">RI-14 Inadequate System Alignment <span>OP</span></a></td></tr>
+<tr class="hit"><td class="n">DAM-6</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/development-acquisition-and-maintenance/vi-acquisition/" rel="noopener">VI Acquisition</a></td><td><a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-8_tampering-with-the-foundational-model.md" rel="noopener" title="Tampering With the Foundational Model">RI-8 Tampering With the Foundational Model <span>SEC</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-23_intellectual-property-ip-and-copyright.md" rel="noopener" title="Intellectual Property (IP) and Copyright">RI-23 Intellectual Property (IP) and Copyright <span>RC</span></a></td></tr>
+<tr class="hit"><td class="n">DAM-7</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/development-acquisition-and-maintenance/vii-maintenance/" rel="noopener">VII Maintenance</a></td><td><a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-5_foundation-model-versioning.md" rel="noopener" title="Foundation Model Versioning">RI-5 Foundation Model Versioning <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-19_data-quality-and-drift.md" rel="noopener" title="Data Quality and Drift">RI-19 Data Quality and Drift <span>OP</span></a></td></tr>
+<tr><td class="n">DAM App. A</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/development-acquisition-and-maintenance/appendix-a-examination-procedures/" rel="noopener">Appendix A: Examination Procedures</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">DAM App. B</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/development-acquisition-and-maintenance/appendix-b-glossary/" rel="noopener">Appendix B: Glossary</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">DAM App. C</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/development-acquisition-and-maintenance/appendix-c-abbreviations/" rel="noopener">Appendix C: Abbreviations</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">DAM App. D</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/development-acquisition-and-maintenance/appendix-d-references/" rel="noopener">Appendix D: References</a></td><td><span class="none">None mapped</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section id="sec">
+  <h2><a href="https://ithandbook.ffiec.gov/it-booklets/information-security/" rel="noopener">Information Security</a> <span class="code">SEC</span></h2>
+  <p class="lead">How the information security program is governed, run and tested: threats, controls, security operations and independent assurance.</p>
+  <div class="facts">
+    <div>8<span>SECTIONS</span></div>
+    <div>3<span>TIED TO FINOS AIGF RISKS</span></div>
+    <div>5<span>DISTINCT FINOS RISKS</span></div>
+    <div class="txt"><a href="ai-governance-catalog.html">Catalog items 12, 24 to 26, 39 to 41, 44</a><span>CYBERSECURITY</span></div>
+  </div>
+  <div class="scroll"><table>
+    <thead><tr><th>Ref</th><th>Section</th><th>FINOS AIGF risks mapped here</th></tr></thead>
+    <tbody>
+<tr><td class="n">SEC intro</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/information-security/introduction/" rel="noopener">Introduction</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">SEC-1</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/information-security/i-governance-of-the-information-security-program/" rel="noopener">I Governance of the Information Security Program</a></td><td><span class="none">None mapped</span></td></tr>
+<tr class="hit"><td class="n">SEC-2</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/information-security/ii-information-security-program-management/" rel="noopener">II Information Security Program Management</a></td><td><a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-1_information-leaked-to-hosted-model.md" rel="noopener" title="Information Leaked To Hosted Model">RI-1 Information Leaked To Hosted Model <span>RC</span></a></td></tr>
+<tr class="hit"><td class="n">SEC-3</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/information-security/iii-security-operations/" rel="noopener">III Security Operations</a></td><td><a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-1_information-leaked-to-hosted-model.md" rel="noopener" title="Information Leaked To Hosted Model">RI-1 Information Leaked To Hosted Model <span>RC</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-2_information-leaked-to-vector-store.md" rel="noopener" title="Information Leaked to Vector Store">RI-2 Information Leaked to Vector Store <span>SEC</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-8_tampering-with-the-foundational-model.md" rel="noopener" title="Tampering With the Foundational Model">RI-8 Tampering With the Foundational Model <span>SEC</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-9_data-poisoning.md" rel="noopener" title="Data Poisoning">RI-9 Data Poisoning <span>SEC</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-10_prompt-injection.md" rel="noopener" title="Prompt Injection">RI-10 Prompt Injection <span>SEC</span></a></td></tr>
+<tr class="hit"><td class="n">SEC-4</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/information-security/iv-information-security-program-effectiveness/" rel="noopener">IV Information Security Program Effectiveness</a></td><td><a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-2_information-leaked-to-vector-store.md" rel="noopener" title="Information Leaked to Vector Store">RI-2 Information Leaked to Vector Store <span>SEC</span></a></td></tr>
+<tr><td class="n">SEC App. A</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/information-security/appendix-a-examination-procedures/" rel="noopener">Appendix A: Examination Procedures</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">SEC App. B</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/information-security/appendix-b-glossary/" rel="noopener">Appendix B: Glossary</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">SEC App. C</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/information-security/appendix-c-laws-regulations-and-guidance/" rel="noopener">Appendix C: Laws, Regulations, and Guidance</a></td><td><span class="none">None mapped</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section id="mgt">
+  <h2><a href="https://ithandbook.ffiec.gov/it-booklets/management/" rel="noopener">Management</a> <span class="code">MGT</span></h2>
+  <p class="lead">How the board and management govern IT and manage IT risk, from oversight and structure to metrics and reporting.</p>
+  <div class="facts">
+    <div>7<span>SECTIONS</span></div>
+    <div>2<span>TIED TO FINOS AIGF RISKS</span></div>
+    <div>7<span>DISTINCT FINOS RISKS</span></div>
+    <div class="txt"><a href="ai-governance-catalog.html">Catalog items 9, 13, 34, 37</a><span>AI RISK FRAMEWORKS; MODEL RISK</span></div>
+  </div>
+  <div class="scroll"><table>
+    <thead><tr><th>Ref</th><th>Section</th><th>FINOS AIGF risks mapped here</th></tr></thead>
+    <tbody>
+<tr><td class="n">MGT intro</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/management/introduction/" rel="noopener">Introduction</a></td><td><span class="none">None mapped</span></td></tr>
+<tr class="hit"><td class="n">MGT-1</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/management/i-governance/" rel="noopener">I Governance</a></td><td><a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-18_model-overreach-expanded-use.md" rel="noopener" title="Model Overreach / Expanded Use">RI-18 Model Overreach / Expanded Use <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-22_regulatory-compliance-and-oversight.md" rel="noopener" title="Regulatory Compliance and Oversight">RI-22 Regulatory Compliance and Oversight <span>RC</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-23_intellectual-property-ip-and-copyright.md" rel="noopener" title="Intellectual Property (IP) and Copyright">RI-23 Intellectual Property (IP) and Copyright <span>RC</span></a></td></tr>
+<tr class="hit"><td class="n">MGT-2</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/management/ii-risk-management/" rel="noopener">II Risk Management</a></td><td><a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-4_hallucination-and-inaccurate-outputs.md" rel="noopener" title="Hallucination and Inaccurate Outputs">RI-4 Hallucination and Inaccurate Outputs <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-16_bias-and-discrimination.md" rel="noopener" title="Bias and Discrimination">RI-16 Bias and Discrimination <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-17_lack-of-explainability.md" rel="noopener" title="Lack of Explainability">RI-17 Lack of Explainability <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-18_model-overreach-expanded-use.md" rel="noopener" title="Model Overreach / Expanded Use">RI-18 Model Overreach / Expanded Use <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-20_reputational-risk.md" rel="noopener" title="Reputational Risk">RI-20 Reputational Risk <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-22_regulatory-compliance-and-oversight.md" rel="noopener" title="Regulatory Compliance and Oversight">RI-22 Regulatory Compliance and Oversight <span>RC</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-23_intellectual-property-ip-and-copyright.md" rel="noopener" title="Intellectual Property (IP) and Copyright">RI-23 Intellectual Property (IP) and Copyright <span>RC</span></a></td></tr>
+<tr><td class="n">MGT-3</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/management/iii-it-risk-management/" rel="noopener">III IT Risk Management</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">MGT App. A</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/management/appendix-a-examination-procedures/" rel="noopener">Appendix A: Examination Procedures</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">MGT App. B</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/management/appendix-b-glossary/" rel="noopener">Appendix B: Glossary</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">MGT App. C</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/management/appendix-c-references/" rel="noopener">Appendix C: References</a></td><td><span class="none">None mapped</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section id="aio">
+  <h2><a href="https://ithandbook.ffiec.gov/it-booklets/architecture-infrastructure-and-operations/" rel="noopener">Architecture, Infrastructure, and Operations</a> <span class="code">AIO</span></h2>
+  <p class="lead">How technology is designed, built out and run: architecture, data governance, asset inventories, operations and evolving technologies, including AI and machine learning.</p>
+  <div class="facts">
+    <div>12<span>SECTIONS</span></div>
+    <div>1<span>TIED TO FINOS AIGF RISKS</span></div>
+    <div>1<span>DISTINCT FINOS RISKS</span></div>
+    <div class="txt"><a href="ai-governance-catalog.html">Catalog items 9 to 12, 36</a><span>AI RISK FRAMEWORKS; RISK DATA AND REPORTING</span></div>
+  </div>
+  <div class="scroll"><table>
+    <thead><tr><th>Ref</th><th>Section</th><th>FINOS AIGF risks mapped here</th></tr></thead>
+    <tbody>
+<tr><td class="n">AIO intro</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/architecture-infrastructure-and-operations/introduction/" rel="noopener">Introduction</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">AIO-1</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/architecture-infrastructure-and-operations/i-architecture-infrastructure-and-operations/" rel="noopener">I Architecture, Infrastructure, and Operations</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">AIO-2</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/architecture-infrastructure-and-operations/ii-architecture-infrastructure-and-operations-governance/" rel="noopener">II Architecture, Infrastructure, and Operations Governance</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">AIO-3</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/architecture-infrastructure-and-operations/iii-common-aio-risk-management-topics/" rel="noopener">III Common AIO Risk Management Topics</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">AIO-4</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/architecture-infrastructure-and-operations/iv-architecture/" rel="noopener">IV Architecture</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">AIO-5</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/architecture-infrastructure-and-operations/v-infrastructure/" rel="noopener">V Infrastructure</a></td><td><span class="none">None mapped</span></td></tr>
+<tr class="hit"><td class="n">AIO-6</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/architecture-infrastructure-and-operations/vi-operations/" rel="noopener">VI Operations</a></td><td><a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-7_availability-of-foundational-model.md" rel="noopener" title="Availability of Foundational Model">RI-7 Availability of Foundational Model <span>OP</span></a></td></tr>
+<tr><td class="n">AIO-7</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/architecture-infrastructure-and-operations/vii-evolving-technologies/" rel="noopener">VII Evolving Technologies</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">AIO App. A</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/architecture-infrastructure-and-operations/appendix-a-examination-procedures/" rel="noopener">Appendix A: Examination Procedures</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">AIO App. B</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/architecture-infrastructure-and-operations/appendix-b-glossary/" rel="noopener">Appendix B: Glossary</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">AIO App. C</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/architecture-infrastructure-and-operations/appendix-c-abbreviations/" rel="noopener">Appendix C: Abbreviations</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">AIO App. D</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/architecture-infrastructure-and-operations/appendix-d-references/" rel="noopener">Appendix D: References</a></td><td><span class="none">None mapped</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section id="ots">
+  <h2><a href="https://ithandbook.ffiec.gov/it-booklets/outsourcing-technology-services/" rel="noopener">Outsourcing Technology Services</a> <span class="code">OTS</span></h2>
+  <p class="lead">How an institution manages technology it outsources: risk assessment, provider selection, due diligence, contracts and ongoing monitoring.</p>
+  <div class="facts">
+    <div>8<span>SECTIONS</span></div>
+    <div>1<span>TIED TO FINOS AIGF RISKS</span></div>
+    <div>5<span>DISTINCT FINOS RISKS</span></div>
+    <div class="txt"><a href="ai-governance-catalog.html">Catalog items 15, 24, 38, 45</a><span>THIRD PARTIES AND AI VENDORS</span></div>
+  </div>
+  <div class="scroll"><table>
+    <thead><tr><th>Ref</th><th>Section</th><th>FINOS AIGF risks mapped here</th></tr></thead>
+    <tbody>
+<tr><td class="n">OTS intro</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/outsourcing-technology-services/introduction/" rel="noopener">Introduction</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">OTS-1</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/outsourcing-technology-services/board-and-management-responsibilities/" rel="noopener">Board and Management Responsibilities</a></td><td><span class="none">None mapped</span></td></tr>
+<tr class="hit"><td class="n">OTS-2</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/outsourcing-technology-services/risk-management/" rel="noopener">Risk Management</a></td><td><a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-1_information-leaked-to-hosted-model.md" rel="noopener" title="Information Leaked To Hosted Model">RI-1 Information Leaked To Hosted Model <span>RC</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-5_foundation-model-versioning.md" rel="noopener" title="Foundation Model Versioning">RI-5 Foundation Model Versioning <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-7_availability-of-foundational-model.md" rel="noopener" title="Availability of Foundational Model">RI-7 Availability of Foundational Model <span>OP</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-8_tampering-with-the-foundational-model.md" rel="noopener" title="Tampering With the Foundational Model">RI-8 Tampering With the Foundational Model <span>SEC</span></a> <a class="chip" href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-23_intellectual-property-ip-and-copyright.md" rel="noopener" title="Intellectual Property (IP) and Copyright">RI-23 Intellectual Property (IP) and Copyright <span>RC</span></a></td></tr>
+<tr><td class="n">OTS-3</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/outsourcing-technology-services/related-topics/" rel="noopener">Related Topics</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">OTS App. A</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/outsourcing-technology-services/appendix-a-examination-procedures/" rel="noopener">Appendix A: Examination Procedures</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">OTS App. B</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/outsourcing-technology-services/appendix-b-laws-regulations-and-guidance/" rel="noopener">Appendix B: Laws, Regulations, and Guidance</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">OTS App. C</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/outsourcing-technology-services/appendix-c-foreign-based-third-party-service-providers/" rel="noopener">Appendix C: Foreign-Based Third-Party Service Providers</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">OTS App. D</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/outsourcing-technology-services/appendix-d-managed-security-service-providers/" rel="noopener">Appendix D: Managed Security Service Providers</a></td><td><span class="none">None mapped</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section id="rps">
+  <h2><a href="https://ithandbook.ffiec.gov/it-booklets/retail-payment-systems/" rel="noopener">Retail Payment Systems</a> <span class="code">RPS</span></h2>
+  <p class="lead">Risks and controls in retail payments: checks, ACH, cards, person-to-person payments and newer payment technologies.</p>
+  <div class="facts">
+    <div>9<span>SECTIONS</span></div>
+    <div>0<span>TIED TO FINOS AIGF RISKS</span></div>
+    <div>0<span>DISTINCT FINOS RISKS</span></div>
+    <div class="txt"><a href="ai-governance-catalog.html">Catalog items 24, 28</a><span>CYBERSECURITY; AGENTIC AI</span></div>
+  </div>
+  <div class="scroll"><table>
+    <thead><tr><th>Ref</th><th>Section</th><th>FINOS AIGF risks mapped here</th></tr></thead>
+    <tbody>
+<tr><td class="n">RPS intro</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/retail-payment-systems/introduction/" rel="noopener">Introduction</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">RPS-1</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/retail-payment-systems/retail-payment-systems-overview/" rel="noopener">Retail Payment Systems Overview</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">RPS-2</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/retail-payment-systems/payment-instruments-clearing-and-settlement/" rel="noopener">Payment Instruments, Clearing, and Settlement</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">RPS-3</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/retail-payment-systems/retail-payment-systems-risk-management/" rel="noopener">Retail Payment Systems Risk Management</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">RPS App. A</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/retail-payment-systems/appendix-a-examination-procedures/" rel="noopener">Appendix A: Examination Procedures</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">RPS App. B</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/retail-payment-systems/appendix-b-glossary/" rel="noopener">Appendix B: Glossary</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">RPS App. C</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/retail-payment-systems/appendix-c-schematic-of-retail-payments-access-channels-payments-method/" rel="noopener">Appendix C: Schematic of Retail Payments Access Channels &amp; Payments Method</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">RPS App. D</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/retail-payment-systems/appendix-d-laws-regulations-and-guidance/" rel="noopener">Appendix D: Laws, Regulations, and Guidance</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">RPS App. E</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/retail-payment-systems/appendix-e-mobile-financial-services/" rel="noopener">Appendix E: Mobile Financial Services</a></td><td><span class="none">None mapped</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section id="wps">
+  <h2><a href="https://ithandbook.ffiec.gov/it-booklets/wholesale-payment-systems/" rel="noopener">Wholesale Payment Systems</a> <span class="code">WPS</span></h2>
+  <p class="lead">Risks and controls in wholesale payments and securities settlement: Fedwire, CHIPS, SWIFT, CLS and the settlement systems.</p>
+  <div class="facts">
+    <div>11<span>SECTIONS</span></div>
+    <div>0<span>TIED TO FINOS AIGF RISKS</span></div>
+    <div>0<span>DISTINCT FINOS RISKS</span></div>
+    <div class="txt"><a href="ai-governance-catalog.html">Catalog items 24, 36</a><span>CYBERSECURITY; RISK DATA AND REPORTING</span></div>
+  </div>
+  <div class="scroll"><table>
+    <thead><tr><th>Ref</th><th>Section</th><th>FINOS AIGF risks mapped here</th></tr></thead>
+    <tbody>
+<tr><td class="n">WPS intro</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/wholesale-payment-systems/introduction/" rel="noopener">Introduction</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">WPS-1</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/wholesale-payment-systems/interbank-payment-and-messaging-systems/" rel="noopener">Interbank Payment and Messaging Systems</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">WPS-2</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/wholesale-payment-systems/securities-settlement-systems/" rel="noopener">Securities Settlement Systems</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">WPS-3</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/wholesale-payment-systems/intrabank-payment-and-messaging-systems/" rel="noopener">Intrabank Payment and Messaging Systems</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">WPS-4</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/wholesale-payment-systems/wholesale-payment-systems-risk-management/" rel="noopener">Wholesale Payment Systems Risk Management</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">WPS App. A</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/wholesale-payment-systems/appendix-a-examination-procedures/" rel="noopener">Appendix A: Examination Procedures</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">WPS App. B</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/wholesale-payment-systems/appendix-b-glossary/" rel="noopener">Appendix B: Glossary</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">WPS App. C</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/wholesale-payment-systems/appendix-c-laws-regulations-and-guidance/" rel="noopener">Appendix C: Laws, Regulations and Guidance</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">WPS App. D</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/wholesale-payment-systems/appendix-d-legal-framework-for-interbank-payment-systems/" rel="noopener">Appendix D: Legal Framework for Interbank Payment Systems</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">WPS App. E</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/wholesale-payment-systems/appendix-e-federal-reserve-board-payment-system-risk-policy-daylight-overdrafts/" rel="noopener">Appendix E: Federal Reserve Board Payment System Risk Policy: Daylight Overdrafts</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">WPS App. F</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/wholesale-payment-systems/appendix-f-payment-system-resiliency/" rel="noopener">Appendix F: Payment System Resiliency</a></td><td><span class="none">None mapped</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section id="tsp">
+  <h2><a href="https://ithandbook.ffiec.gov/it-booklets/supervision-of-technology-service-providers/" rel="noopener">Supervision of Technology Service Providers</a> <span class="code">TSP</span></h2>
+  <p class="lead">How the agencies themselves examine technology service providers, including the URSIT rating system.</p>
+  <div class="facts">
+    <div>6<span>SECTIONS</span></div>
+    <div>0<span>TIED TO FINOS AIGF RISKS</span></div>
+    <div>0<span>DISTINCT FINOS RISKS</span></div>
+    <div class="txt"><a href="ai-governance-catalog.html">Catalog items 15, 45</a><span>THIRD PARTIES AND AI VENDORS</span></div>
+  </div>
+  <div class="scroll"><table>
+    <thead><tr><th>Ref</th><th>Section</th><th>FINOS AIGF risks mapped here</th></tr></thead>
+    <tbody>
+<tr><td class="n">TSP intro</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/supervision-of-technology-service-providers/introduction/" rel="noopener">Introduction</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">TSP-1</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/supervision-of-technology-service-providers/supervisory-policy/" rel="noopener">Supervisory Policy</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">TSP-2</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/supervision-of-technology-service-providers/supervisory-programs/" rel="noopener">Supervisory Programs</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">TSP-3</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/supervision-of-technology-service-providers/roles-and-responsibilities/" rel="noopener">Roles and Responsibilities</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">TSP-4</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/supervision-of-technology-service-providers/risk-based-supervision/" rel="noopener">Risk-Based Supervision</a></td><td><span class="none">None mapped</span></td></tr>
+<tr><td class="n">TSP App. A</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets/supervision-of-technology-service-providers/appendix-a-ursit/" rel="noopener">Appendix A: URSIT</a></td><td><span class="none">None mapped</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="archived">
+  <h2><a href="https://ithandbook.ffiec.gov/it-booklets/archived-booklets/" rel="noopener">Archived Booklets</a></h2>
+  <p class="lead">Superseded booklets the FFIEC keeps for reference. Examiners work from the ten current booklets above.</p>
+</section>
+
+<section id="gaps">
+  <h2>Where the FINOS mapping stops</h2>
+  <p class="lead">FINOS AIGF ties 54 risk links to 17 FFIEC sections. Every non-agentic risk has at least one. FINOS mitigations have none, and neither do the 7 agentic risks below (RI-24 to RI-30).</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Risk</th><th>Title</th><th>Type</th></tr></thead>
+    <tbody>
+<tr><td class="n">RI-24</td><td class="name"><a href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-24_agent-action-authorization-bypass.md" rel="noopener">Agent Action Authorization Bypass</a></td><td>SEC</td></tr>
+<tr><td class="n">RI-25</td><td class="name"><a href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-25_tool-chain-manipulation-and-injection.md" rel="noopener">Tool Chain Manipulation and Injection</a></td><td>SEC</td></tr>
+<tr><td class="n">RI-26</td><td class="name"><a href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-26_mcp-server-supply-chain-compromise.md" rel="noopener">MCP Server Supply Chain Compromise</a></td><td>SEC</td></tr>
+<tr><td class="n">RI-27</td><td class="name"><a href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-27_agent-state-persistence-poisoning.md" rel="noopener">Agent State Persistence Poisoning</a></td><td>SEC</td></tr>
+<tr><td class="n">RI-28</td><td class="name"><a href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-28_multi-agent-trust-boundary-violations.md" rel="noopener">Multi-Agent Trust Boundary Violations</a></td><td>OP</td></tr>
+<tr><td class="n">RI-29</td><td class="name"><a href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-29_agent-mediated-credential-discovery-and-harvesting.md" rel="noopener">Agent-Mediated Credential Discovery and Harvesting</a></td><td>SEC</td></tr>
+<tr><td class="n">RI-30</td><td class="name"><a href="https://github.com/finos/ai-governance-framework/blob/main/docs/_risks/ri-30_skill-plugin-supply-chain-compromise.md" rel="noopener">Skill/Plugin Supply Chain Compromise</a></td><td>SEC</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Also unmapped: AIO VII, the section that holds the Handbook's AI and machine learning text, and the Retail Payment Systems, Wholesale Payment Systems and Supervision of Technology Service Providers booklets. OP: operational risk. SEC: security risk. RC: regulatory and compliance risk, as grouped in the FINOS AI Governance Framework.</p>
+</section>
+</main>
+<footer>
+  Section titles and links come from the FFIEC IT Examination Handbook InfoBase; risk ties come from the FINOS AI Governance Framework (open source, Linux Foundation). Alyceum implements or aligns with the standards listed. Neither the FFIEC nor FINOS endorses Alyceum, and no logos are used. Booklet descriptions and catalog ties are Alyceum's own summaries. Checked December 22, 2026; confirm each section at its official source. This page is not legal advice. Published under CC0.
+</footer>
+</body>
+</html>

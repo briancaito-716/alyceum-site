@@ -35,6 +35,7 @@
   td.n { font-family:'Space Grotesk', sans-serif; color:var(--neon); width:40px; }
   td.name { font-weight:500; min-width:220px; }
   td.st { white-space:nowrap; color:var(--text); }
+  a.more { font-size:12px; font-weight:400; }
   .note { border-left:3px solid var(--neon); padding:12px 16px; background:var(--panel); margin:16px 0 0; color:var(--muted); max-width:860px; }
   footer { padding:48px 24px 64px; color:var(--muted); font-size:12.5px; border-top:1px solid var(--line); margin-top:48px; }
   @media (max-width:640px) { h1 { font-size:30px; } td.st { white-space:normal; } }
@@ -52,7 +53,7 @@
     <div>Jan 1, 2027<span>RAISE ACT TAKES EFFECT</span></div>
   </div>
   <nav>
-    <a href="#federal">Federal executive</a><a href="#banking">Banking supervisors</a><a href="#consumer">Consumer and markets</a><a href="#newyork">New York</a><a href="#international">International</a><a href="#finos-refs">FINOS references</a><a href="#canada">Canada</a><a href="#domains">QR licensing domains</a><a href="#watch">Watch list</a>
+    <a href="#federal">Federal executive</a><a href="#banking">Banking supervisors</a><a href="#consumer">Consumer and markets</a><a href="#newyork">New York</a><a href="#international">International</a><a href="#finos-refs">FINOS references</a><a href="#canada">Canada</a><a href="ffiec-it-handbook.html">FFIEC booklets</a><a href="#domains">QR licensing domains</a><a href="#watch">Watch list</a>
   </nav>
 </header>
 <main>
@@ -145,7 +146,7 @@
   <div class="scroll"><table>
     <thead><tr><th>#</th><th>Item</th><th>Issuer</th><th>Status</th><th>Applies to</th><th>What it asks for</th></tr></thead>
     <tbody>
-<tr><td class="n">38</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets" rel="noopener">FFIEC IT Examination Handbook</a></td><td>FFIEC</td><td class="st">Examiner guidance, updated through 2024</td><td>Banks and credit unions</td><td>IT governance, architecture, development, security and outsourcing expectations applied to AI systems.</td></tr>
+<tr><td class="n">38</td><td class="name"><a href="https://ithandbook.ffiec.gov/it-booklets" rel="noopener">FFIEC IT Examination Handbook</a><br><a class="more" href="ffiec-it-handbook.html">Booklet-by-booklet map</a></td><td>FFIEC</td><td class="st">Examiner guidance, updated through 2024</td><td>Banks and credit unions</td><td>IT governance, architecture, development, security and outsourcing expectations applied to AI systems.</td></tr>
 <tr><td class="n">39</td><td class="name"><a href="https://csrc.nist.gov/News/2025/nist-releases-revision-to-sp-800-53-controls" rel="noopener">NIST SP 800-53 Rev 5</a></td><td>NIST</td><td class="st">Release 5.2.0, Aug 2025</td><td>Federal systems; widely used by banks</td><td>Security and privacy control catalog used to evidence AI controls.</td></tr>
 <tr><td class="n">40</td><td class="name">OWASP Top 10 for LLM Applications (2026) and ML Security Top 10 (2023)</td><td>OWASP</td><td class="st">Industry threat lists</td><td>Teams building LLM and ML systems</td><td>Top threats such as prompt injection, data disclosure, excessive agency, data poisoning.</td></tr>
 <tr><td class="n">41</td><td class="name">OWASP Top 10 for Agentic Applications (2026)</td><td>OWASP Agentic Security Initiative</td><td class="st">Industry threat list, 2026</td><td>Teams building AI agents</td><td>Top agent threats, starting with goal hijack and tool misuse.</td></tr>
